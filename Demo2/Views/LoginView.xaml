@@ -1,0 +1,15 @@
+<UserControl x:Class="Demo2.Views.LoginView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Background="#F4F6F8">
+        <Border Width="420" Padding="32" Background="White" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel>
+                <TextBlock Text="Чудо Обувь" FontSize="30" FontWeight="Bold" Foreground="#263238" HorizontalAlignment="Center" />
+                <TextBlock Text="Авторизация" FontSize="18" Margin="0,8,0,24" HorizontalAlignment="Center" />
+                <TextBlock Text="Логин" />
+                <TextBox Text="{Binding Login, UpdateSourceTrigger=PropertyChanged}" Margin="0,6,0,4" Height="32" />
+                <TextBlock Text="{Binding ErrorMessage}" Foreground="Crimson" TextWrapping="Wrap" Margin="0,4,0,12" />
+                <Button Content="Продолжить" Command="{Binding ContinueCommand}" Height="34" Margin="0,0,0,8" />
+                <Button Content="Продолжить как гость" Command="{Binding GuestCommand}" Height="34" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

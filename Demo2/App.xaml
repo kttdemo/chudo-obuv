@@ -1,0 +1,13 @@
+﻿<Application x:Class="Demo2.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Demo2"
+             xmlns:vm="clr-namespace:Demo2.ViewModels"
+             xmlns:views="clr-namespace:Demo2.Views"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <DataTemplate DataType="{x:Type vm:LoginViewModel}"><views:LoginView /></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:CatalogViewModel}"><views:CatalogView /></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:OrdersViewModel}"><views:OrdersView /></DataTemplate>
+    </Application.Resources>
+</Application>
